@@ -1,6 +1,6 @@
 # Cortex
 
-Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, vérifie leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
+Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, fait vérifier leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
 
 **[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (44 Mo)
 
@@ -10,7 +10,9 @@ Prenez l'un ou l'autre : ils s'installent au même endroit.
 
 ![Une discussion avec l'agent principal, et le suivi des sous-agents](images/discussions.webp)
 
-L'agent principal organise et vérifie, les sous-agents écrivent. Vous pouvez leur écrire pendant qu'ils travaillent : le message attend qu'ils aient fini, ou part tout de suite avec « Envoyer maintenant ».
+L'agent principal ne travaille pas lui-même : il reste disponible et vous répond pendant que l'équipe avance. Pour une simple recherche, il envoie un sous-agent invisible et vous donne la réponse.
+
+Vous pouvez aussi écrire à un sous-agent qui travaille : le message attend qu'il ait fini, ou part tout de suite avec « Envoyer maintenant ».
 
 ## Installer
 

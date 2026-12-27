@@ -1,23 +1,22 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "date": "2026-12-27",
   "notes": [
-    "Un message écrit pendant qu'un agent travaille attend qu'il ait fini. « Envoyer maintenant », ou Ctrl Entrée, l'interrompt pour qu'il le lise tout de suite.",
-    "Tant qu'il attend, un message se modifie ou se retire.",
-    "L'agent principal n'écrit plus dans les fichiers : il organise, vérifie et vous répond. Les sous-agents font le travail.",
-    "De vraies icônes dans vos projets : les agents ont tout Lucide, et remplacent celles dessinées à la main quand vous le demandez.",
-    "Les fichiers que vous joignez arrivent aussi aux sous-agents qui en ont besoin."
+    "L'agent principal est toujours disponible : il ne fait plus aucun travail lui-même et vous répond pendant que les autres avancent.",
+    "Demandez-lui où ils en sont : il le sait, sans devoir aller voir.",
+    "Sous-agents invisibles : pour trouver un fichier, lancer les tests ou vérifier un travail, il en envoie un. Vous ne voyez qu'une ligne, puis la réponse.",
+    "Un message envoyé pendant qu'il réfléchit est lu dans l'instant, sans attendre la fin."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 44129300,
-      "sha256": "d6c66bfedb9d5dc671179a55f839131224516eb3d1f76b47f70b6a179bfdf4e4"
+      "size": 44140908,
+      "sha256": "e74d4b79bca01a5767b7a728b258fcad17ddc38187dcdb6739784237ec5204d4"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 94002687,
-      "sha256": "9150b11dfb7357e69c978a1b115d8affdc437706d8a394ce3ec4741dc3c64898"
+      "size": 94002100,
+      "sha256": "d379bd37a98260d29658bfb5eda818a7a41f62146293e9c4b9df3605616405f5"
     }
   }
 }
