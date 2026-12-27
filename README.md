@@ -1,1 +1,50 @@
-# cortex-app
+# Cortex
+
+Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, vérifie leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
+
+**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (44 Mo)
+
+![Une discussion avec l'agent principal, et le suivi des sous-agents](images/discussions.webp)
+
+## Installer
+
+1. Ouvrez `Cortex-Installer.exe`.
+2. Si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations complémentaires », puis « Exécuter quand même ». L'application n'est pas signée.
+
+Cortex s'installe sans droits d'administrateur, puis s'ouvre. Il se met ensuite à jour tout seul : la nouvelle version se télécharge et s'installe quand vous le fermez. Vous pouvez couper cela dans Paramètres, Mises à jour.
+
+Pour le désinstaller : Paramètres de Windows, Applications, Cortex.
+
+## Connecter une IA
+
+- **Votre abonnement ChatGPT**, Plus ou Pro : « Continuer avec ChatGPT ».
+- **Une clé API** Claude, ChatGPT, Gemini ou Mistral. Elle se paie à l'usage, chez le fournisseur.
+- **Ollama** sur votre PC, ou un serveur compatible avec l'API d'OpenAI.
+
+Un abonnement Claude s'utilise dans Claude Code, que Cortex ouvre pour vous. Les agents de Cortex ne s'en servent pas.
+
+**Beaucoup d'agents consomment beaucoup de jetons.** La page Consommation, Ctrl U, montre les jetons et le prix, et permet de fixer une limite par mois.
+
+![Jetons et prix par jour, par projet, par modèle et par agent](images/consommation.webp)
+
+## Revenir en arrière
+
+Cortex garde une version du projet avant chacun de vos messages. Ctrl H, choisissez un moment, puis « Revenir ici ». Cela marche pour tout le projet ou pour un seul fichier, et s'annule.
+
+![La liste des versions et les fichiers qui vont changer](images/versions.webp)
+
+## Suivre les agents
+
+La carte montre qui travaille sur quoi, avec les notes et les fichiers du projet.
+
+![La carte des agents, des notes et des fichiers](images/cerveau.webp)
+
+## Vos données
+
+Projets, discussions, réglages et clés restent sur votre PC ; Windows chiffre les clés. Vos messages et les fichiers que lisent les agents partent chez le fournisseur d'IA que vous avez choisi.
+
+Par défaut, les agents modifient librement les fichiers du projet, et demandent votre accord pour lancer une commande ou toucher au reste du PC. Relisez ce qu'ils font quand cela compte.
+
+---
+
+Cortex n'est pas un produit d'Anthropic, de Google, de Mistral ou d'OpenAI. Les licences des composants sont dans Paramètres, À propos.

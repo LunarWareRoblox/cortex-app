@@ -1,0 +1,19 @@
+{
+  "version": "1.8.0",
+  "date": "2026-12-27",
+  "notes": [
+    "Mises à jour automatiques : la nouvelle version se télécharge seule et s'installe quand vous fermez Cortex.",
+    "Page Consommation : jetons et prix par jour, par modèle, par projet et par agent, avec un plafond à fixer.",
+    "Versions du projet : revenez en arrière sur tout le projet ou sur un seul fichier, Ctrl H.",
+    "Carte du cerveau redessinée : des icônes sans cercle, un seul fond.",
+    "En hiver, une guirlande ou un bonhomme de neige à construire, et la neige qui tombe.",
+    "Accès « Tout autoriser » : les agents ne vous demandent plus rien."
+  ],
+  "files": {
+    "cortex": {
+      "name": "Cortex-Installer.exe",
+      "size": 43765725,
+      "sha256": "d1ade03b8d18ca7ff16d7b7d3f951ae22d0477d5c311771ef41af55b7158dd65"
+    }
+  }
+}
