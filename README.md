@@ -10,6 +10,8 @@ Prenez l'un ou l'autre : ils s'installent au même endroit.
 
 ![Une discussion avec l'agent principal, et le suivi des sous-agents](images/discussions.webp)
 
+L'agent principal organise et vérifie, les sous-agents écrivent. Vous pouvez leur écrire pendant qu'ils travaillent : le message attend qu'ils aient fini, ou part tout de suite avec « Envoyer maintenant ».
+
 ## Installer
 
 1. Ouvrez l'installateur.

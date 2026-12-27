@@ -1,24 +1,23 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "date": "2026-12-27",
   "notes": [
-    "Mises à jour automatiques : la nouvelle version se télécharge seule et s'installe quand vous fermez Cortex.",
-    "Page Consommation : jetons et prix par jour, par modèle, par projet et par agent, avec un plafond à fixer.",
-    "Versions du projet : revenez en arrière sur tout le projet ou sur un seul fichier, Ctrl H.",
-    "Carte du cerveau redessinée : des icônes sans cercle, un seul fond.",
-    "En hiver, une guirlande ou un bonhomme de neige à construire, et la neige qui tombe.",
-    "Accès « Tout autoriser » : les agents ne vous demandent plus rien."
+    "Un message écrit pendant qu'un agent travaille attend qu'il ait fini. « Envoyer maintenant », ou Ctrl Entrée, l'interrompt pour qu'il le lise tout de suite.",
+    "Tant qu'il attend, un message se modifie ou se retire.",
+    "L'agent principal n'écrit plus dans les fichiers : il organise, vérifie et vous répond. Les sous-agents font le travail.",
+    "De vraies icônes dans vos projets : les agents ont tout Lucide, et remplacent celles dessinées à la main quand vous le demandez.",
+    "Les fichiers que vous joignez arrivent aussi aux sous-agents qui en ont besoin."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 43765725,
-      "sha256": "d1ade03b8d18ca7ff16d7b7d3f951ae22d0477d5c311771ef41af55b7158dd65"
+      "size": 44129300,
+      "sha256": "d6c66bfedb9d5dc671179a55f839131224516eb3d1f76b47f70b6a179bfdf4e4"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 93657282,
-      "sha256": "7dfcef664216764bed53c66a028caf6a6524b2cc926f214d78347711b94068c3"
+      "size": 94002687,
+      "sha256": "9150b11dfb7357e69c978a1b115d8affdc437706d8a394ce3ec4741dc3c64898"
     }
   }
 }
