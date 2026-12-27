@@ -14,6 +14,11 @@
       "name": "Cortex-Installer.exe",
       "size": 43765725,
       "sha256": "d1ade03b8d18ca7ff16d7b7d3f951ae22d0477d5c311771ef41af55b7158dd65"
+    },
+    "roblox": {
+      "name": "Cortex-Installer-roblox.exe",
+      "size": 93657282,
+      "sha256": "7dfcef664216764bed53c66a028caf6a6524b2cc926f214d78347711b94068c3"
     }
   }
 }
