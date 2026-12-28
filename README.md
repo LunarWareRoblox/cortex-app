@@ -2,9 +2,9 @@
 
 Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, fait vérifier leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
 
-**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (46 Mo)
+**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (50 Mo)
 
-**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (96 Mo), pour créer aussi des jeux.
+**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (99 Mo), pour créer aussi des jeux.
 
 Prenez l'un ou l'autre : ils s'installent au même endroit.
 
@@ -20,13 +20,26 @@ Vous pouvez aussi écrire à un sous-agent qui travaille : le message attend qu'
 
 ![L'aperçu d'un site dans Cortex](images/apercu.webp)
 
-Trois demandes toutes prêtes, avec le bouton **+** :
+Quatre demandes toutes prêtes, avec le bouton **+** :
 
 - **Analyser ce projet** : comment il est fait, ce qui dépend de quoi, ce qu'il faut améliorer en premier.
 - **Chercher les failles** : clés oubliées, code dangereux, bibliothèques aux failles connues, avec la correction.
 - **Analyser un programme** : un `.exe`, un installateur ou une archive, lu sans jamais être lancé. Une analyse trouve des signes, pas des preuves : gardez votre antivirus.
+- **Enlever le style IA** : ce qui a l'air fait par une IA dans vos pages, vos textes et votre code, corrigé à partir de ce que votre projet a de particulier.
 
 Les agents lisent aussi vos PDF, vos documents Word, Excel et PowerPoint, vos archives, et cherchent sur Internet en citant leurs sources.
+
+## Style IA
+
+Dégradé violet, trois cartes pareilles, « dans un monde en constante évolution » : laissée à elle-même, une IA donne toujours la même réponse. Cortex montre à ses agents ce que tout le monde remarque sauf eux, avec une bibliothèque de 892 fiches et des photos, et quoi faire à la place. Avant de rendre son travail, un agent le relit avec elle. Cela se coupe dans Paramètres, Agents.
+
+![Des pages « style IA » de la bibliothèque, chacune avec son nom](images/style.webp)
+
+## Bloc-notes
+
+Ctrl M ouvre vos pages à vous, avec un titre et du Markdown, les mêmes dans tous vos projets : prompts à garder, idées, listes. Elles s'enregistrent toutes seules. Les agents peuvent les lire quand vous leur en parlez, jamais les modifier. Une page supprimée ne revient pas.
+
+![Le bloc-notes, avec ses pages](images/bloc-notes.webp)
 
 ## Installer
 
