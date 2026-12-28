@@ -1,22 +1,27 @@
 {
-  "version": "1.10.0",
-  "date": "2026-12-27",
+  "version": "1.11.0",
+  "date": "2026-12-28",
   "notes": [
-    "L'agent principal est toujours disponible : il ne fait plus aucun travail lui-même et vous répond pendant que les autres avancent.",
-    "Demandez-lui où ils en sont : il le sait, sans devoir aller voir.",
-    "Sous-agents invisibles : pour trouver un fichier, lancer les tests ou vérifier un travail, il en envoie un. Vous ne voyez qu'une ligne, puis la réponse.",
-    "Un message envoyé pendant qu'il réfléchit est lu dans l'instant, sans attendre la fin."
+    "Aperçu, Ctrl 4 : votre site s'affiche dans Cortex, en taille ordinateur, tablette ou téléphone. « Faire vérifier » envoie un agent le regarder.",
+    "Les agents voient ce qu'ils font : ils ouvrent la page, la prennent en photo, repèrent les défauts et corrigent avant de dire que c'est fini.",
+    "« Analyser ce projet » : la carte du code, ce qui dépend de quoi, et ce qu'il faut améliorer.",
+    "« Chercher les failles » : clés oubliées, code dangereux, bibliothèques aux failles connues.",
+    "« Analyser un programme » : tout ce qu'un .exe laisse voir, sans jamais le lancer.",
+    "Les agents cherchent sur Internet et citent leurs sources.",
+    "PDF, Word, Excel, PowerPoint, archives et bases SQLite : ils les lisent.",
+    "Joignez n'importe quel fichier, jusqu'à 100 Mo : un logo, une police, un document. Les agents le rangent dans le projet, à l'identique.",
+    "Sept nouvelles méthodes de travail : analyser, déboguer, tester, sécuriser, examiner un programme, soigner un site, brancher une API."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 44140908,
-      "sha256": "e74d4b79bca01a5767b7a728b258fcad17ddc38187dcdb6739784237ec5204d4"
+      "size": 45872404,
+      "sha256": "00b7f761cf07dd3419ae7aed59a533a7afe9361fc2c45b5cf50916d16c98521d"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 94002100,
-      "sha256": "d379bd37a98260d29658bfb5eda818a7a41f62146293e9c4b9df3605616405f5"
+      "size": 95778720,
+      "sha256": "b12d04cc4400b6c8496c447425f93dbc027d448fa36601679aaef8033074e909"
     }
   }
 }

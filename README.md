@@ -2,9 +2,9 @@
 
 Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, fait vérifier leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
 
-**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (44 Mo)
+**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (46 Mo)
 
-**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (94 Mo), pour créer aussi des jeux.
+**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (96 Mo), pour créer aussi des jeux.
 
 Prenez l'un ou l'autre : ils s'installent au même endroit.
 
@@ -13,6 +13,20 @@ Prenez l'un ou l'autre : ils s'installent au même endroit.
 L'agent principal ne travaille pas lui-même : il reste disponible et vous répond pendant que l'équipe avance. Pour une simple recherche, il envoie un sous-agent invisible et vous donne la réponse.
 
 Vous pouvez aussi écrire à un sous-agent qui travaille : le message attend qu'il ait fini, ou part tout de suite avec « Envoyer maintenant ».
+
+## Voir et analyser
+
+**Aperçu** : votre site s'affiche dans Cortex, en taille ordinateur, tablette ou téléphone. Les agents regardent aussi la page, la prennent en photo et corrigent ce qui ne va pas avant de dire que c'est fini.
+
+![L'aperçu d'un site dans Cortex](images/apercu.webp)
+
+Trois demandes toutes prêtes, avec le bouton **+** :
+
+- **Analyser ce projet** : comment il est fait, ce qui dépend de quoi, ce qu'il faut améliorer en premier.
+- **Chercher les failles** : clés oubliées, code dangereux, bibliothèques aux failles connues, avec la correction.
+- **Analyser un programme** : un `.exe`, un installateur ou une archive, lu sans jamais être lancé. Une analyse trouve des signes, pas des preuves : gardez votre antivirus.
+
+Les agents lisent aussi vos PDF, vos documents Word, Excel et PowerPoint, vos archives, et cherchent sur Internet en citant leurs sources.
 
 ## Installer
 
@@ -62,9 +76,9 @@ Avec l'extension, les agents écrivent les scripts et fabriquent modèles 3D, an
 
 ## Vos données
 
-Projets, discussions, réglages et clés restent sur votre PC ; Windows chiffre les clés. Vos messages et les fichiers que lisent les agents partent chez le fournisseur d'IA que vous avez choisi.
+Projets, discussions, réglages et clés restent sur votre PC ; Windows chiffre les clés. Vos messages et les fichiers que lisent les agents partent chez le fournisseur d'IA que vous avez choisi. La recherche de failles envoie seulement les noms et les versions de vos bibliothèques à [osv.dev](https://osv.dev).
 
-Par défaut, les agents modifient librement les fichiers du projet, et demandent votre accord pour lancer une commande ou toucher au reste du PC. Relisez ce qu'ils font quand cela compte.
+Par défaut, les agents modifient librement les fichiers du projet, et demandent votre accord pour lancer une commande, toucher au reste du PC ou ouvrir une page web que ni vous ni une recherche n'avez donnée. Relisez ce qu'ils font quand cela compte.
 
 ---
 
