@@ -1,21 +1,23 @@
 {
-  "version": "1.13.1",
+  "version": "1.14.0",
   "date": "2026-12-31",
   "notes": [
-    "Corrigé : prendre une image de Roblox Studio affichait « Feature not supported yet. ». Certaines versions de Studio ne savent pas se photographier : Cortex prend alors lui-même l'image de la vue 3D, dans la fenêtre de Studio.",
-    "Les agents voient de la même façon le jeu auquel ils jouent. Gardez la fenêtre de Studio ouverte, sans la réduire ; elle peut rester derrière une autre. Quatre petits carrés roses clignotent aux coins de la vue : c'est normal.",
-    "Quand aucune image n'est possible, Cortex dit pourquoi et quoi faire."
+    "Quand un agent joue, teste ou prend des photos dans Roblox Studio, un bandeau en haut de l'écran le dit : « Cortex is using Roblox Studio ». Votre souris et votre clavier n'y font plus rien, pour ne pas gêner l'agent.",
+    "« Stop », sur le bandeau, vous rend Studio tout de suite. L'agent n'y touche plus jusqu'à votre prochain message.",
+    "Inspecter un modèle : sélectionnez-le dans Studio, puis « Inspecter la sélection » dans le menu de l'onglet Roblox. Cortex cherche les textures cassées, étirées, floues ou mal raccordées, les faces à l'envers, les trous et ce qui scintille, et montre le modèle de tous les côtés.",
+    "Les agents savent aussi le faire : demandez « inspecte ce modèle, a-t-il des défauts ? ».",
+    "Après la mise à jour, fermez toutes les fenêtres de Studio, puis rouvrez votre lieu depuis Cortex."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 49493687,
-      "sha256": "066679a9de0f19148709285a7afc203da13862b78d917e27dbe27150a647cd9c"
+      "size": 49528174,
+      "sha256": "6b71003c25b4feb2f8a905cf808c073d3cf06dbe8a7eb271f9a37823e6684e1f"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 99522051,
-      "sha256": "b57d2003e057f82fac659f2bb72ff487cfec961801f47ef1cae3890ea5012f30"
+      "size": 99700800,
+      "sha256": "8bfffefd65c57f8c3d65a63fa644f765331360a705f3d61f64f208fe4070ce67"
     }
   }
 }
