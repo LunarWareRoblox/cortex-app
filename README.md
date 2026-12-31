@@ -2,9 +2,9 @@
 
 Vous décrivez un projet. Un agent principal le découpe, confie les tâches à des sous-agents, fait vérifier leur travail et vous rend compte. Tout se passe sur votre PC, Windows 10 ou 11, 64 bits.
 
-**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (50 Mo)
+**[Télécharger Cortex pour Windows](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer.exe)** (53 Mo)
 
-**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (99 Mo), pour créer aussi des jeux.
+**[Télécharger Cortex avec l'extension Roblox](https://github.com/LunarWareRoblox/cortex-app/raw/main/Cortex-Installer-roblox.exe)** (104 Mo), pour créer aussi des jeux.
 
 Prenez l'un ou l'autre : ils s'installent au même endroit.
 
@@ -23,6 +23,10 @@ Cliquez sur un résultat, prenez **Zone** et tracez un rectangle, comme sur le b
 ![Un rectangle tracé sur un modèle 3D, et la note au-dessus](images/zone.webp)
 
 Cela marche sur les images et les vidéos. Avec l'extension Roblox, aussi sur les modèles 3D, les animations et les interfaces de jeu : Cortex dit à l'agent quelles pièces ou quels éléments sont à cet endroit.
+
+## Les erreurs, tout de suite
+
+Dès qu'un agent change du code, Cortex le compile à sa place. Si quelque chose casse, l'agent reçoit le fichier, la ligne et le message, et corrige avant de rendre son travail. Rien à installer pour les pages web et les jeux Roblox ; pour Python, C#, Rust, Go, PHP et Ruby, Cortex se sert des outils de votre PC.
 
 ## Voir et analyser
 
@@ -100,7 +104,7 @@ Avec l'extension, les agents écrivent les scripts et fabriquent modèles 3D, an
 ![La console d'un jeu, ouverte](images/console.webp)
 
 - **Après une mise à jour de Cortex, fermez Studio puis rouvrez-le** : un Studio déjà ouvert garde l'ancien plugin.
-- **Enregistrez le lieu vous-même**, avec Ctrl S dans Studio.
+- **Cortex enregistre le lieu tout seul**, quand les agents ont fini. Studio passe devant une seconde ou deux, jamais pendant que vous y travaillez, et l'ancienne version est gardée. Cela se coupe dans Paramètres, Extensions.
 - Les modèles et les images se publient sous votre compte Roblox. Ne publiez que ce qui est à vous.
 - Un lieu créé hors de Cortex se reprend seulement avec l'accord du propriétaire de Cortex : « Reprendre un lieu existant… » donne le code à lui envoyer.
 

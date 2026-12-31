@@ -1,23 +1,26 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "date": "2026-12-31",
   "notes": [
-    "Tâches : chaque chose que vous demandez a sa ligne dans le Suivi, avec son pourcentage, puis « Fini ». Ouvrez-la pour voir ses étapes et qui y travaille.",
-    "Montrer ce qui ne va pas : cliquez sur un résultat, prenez « Zone », tracez un rectangle comme sur le bureau, écrivez dans la petite note au-dessus, Entrée. Cela marche sur les images, les vidéos, les modèles 3D, les animations et les interfaces de jeu.",
-    "Cortex dit à l'agent quelles pièces du modèle ou quels éléments de l'interface sont à cet endroit, et quelle vue vous regardiez.",
-    "Aussi : une flèche pour déplacer, un clic pour prendre une pièce entière, un dessin à main levée, et jusqu'à neuf endroits envoyés ensemble.",
-    "Le résultat corrigé se recharge tout seul. « Avant » le compare au précédent."
+    "Cortex ne se fige plus quand les agents écrivent beaucoup : vous pouvez écrire et cliquer pendant qu'ils travaillent.",
+    "Compilation automatique : dès qu'un agent change du code, Cortex le compile à sa place et lui montre l'erreur, avec le fichier et la ligne. Il la corrige avant de rendre son travail.",
+    "Elle marche pour les sites et les jeux Roblox sans rien installer, et pour Python, C#, Rust, Go, PHP et Ruby si leurs outils sont sur votre PC. Elle se coupe dans Paramètres, Agents.",
+    "Compilateur Roblox refait : il ne recompile que ce qui a changé, donne toutes les erreurs d'un coup, et un fichier en erreur ne bloque plus les autres.",
+    "Il prévient aussi de ce qui compile mais planterait en jeu : deux modules qui s'attendent, une boucle sans fin, du code de joueur lancé sur le serveur.",
+    "Le lieu Roblox s'enregistre tout seul quand les agents ont fini. Studio passe devant une seconde ou deux, jamais pendant que vous y travaillez. L'ancienne version est gardée.",
+    "Les agents ne vous demandent plus d'ouvrir un menu de Studio : ils enregistrent eux-mêmes, et reprennent une copie de récupération après un plantage.",
+    "Un bouton « Enregistrer le lieu » est dans l'onglet Roblox. L'enregistrement automatique se coupe dans Paramètres, Extensions."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 49577354,
-      "sha256": "5cfd506da1eed5b1b1c5c471e09b2d26275a06fdb6bbb769af4ff1dd40f9b9a5"
+      "size": 53495936,
+      "sha256": "80fc6dec18089b04c6ac4f2dca5a437421f3179bb2f175d03a1af0251325c976"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 99736233,
-      "sha256": "0bf6ad417b8637423223a4cf7f7053300f8ba663d5f0fb459a7306bd42cde01c"
+      "size": 103714918,
+      "sha256": "dc2a06f875f79618b650d2284a58df1a635f500573496db9970bb3fa73803d2a"
     }
   }
 }
