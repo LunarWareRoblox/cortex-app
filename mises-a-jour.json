@@ -1,23 +1,21 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "date": "2026-12-31",
   "notes": [
-    "Corrigé : les versions récentes de Roblox Studio bloquaient le plugin de Cortex, qui affichait « Cortex est fermé ». Après la mise à jour, fermez toutes les fenêtres de Studio, puis rouvrez votre lieu depuis Cortex.",
-    "L'IA joue à votre jeu Roblox : elle voit l'écran, marche, saute, frappe, clique avec sa propre souris, appelle les fonctions du jeu et vérifie un système du début à la fin.",
-    "Chaque jeu Roblox créé avec Cortex a sa console, à ouvrir avec le rond au logo ou F4. Vous seul la voyez, dans Studio et dans le jeu publié.",
-    "Demandez vos commandes à Cortex, par exemple « ajoute /event qui lance une tempête ». /aide, /statut, /reconnect et /effacer y sont déjà.",
-    "Quand Studio est ouvert mais pas relié, Cortex dit pourquoi et quoi faire. « Réparer le lien avec Studio » est dans le menu de l'onglet Roblox."
+    "Corrigé : prendre une image de Roblox Studio affichait « Feature not supported yet. ». Certaines versions de Studio ne savent pas se photographier : Cortex prend alors lui-même l'image de la vue 3D, dans la fenêtre de Studio.",
+    "Les agents voient de la même façon le jeu auquel ils jouent. Gardez la fenêtre de Studio ouverte, sans la réduire ; elle peut rester derrière une autre. Quatre petits carrés roses clignotent aux coins de la vue : c'est normal.",
+    "Quand aucune image n'est possible, Cortex dit pourquoi et quoi faire."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 49504853,
-      "sha256": "c8aa2948b68736cac648fcfd2fd0103fdf9affa7f840c17dc58050b8e2686a83"
+      "size": 49493687,
+      "sha256": "066679a9de0f19148709285a7afc203da13862b78d917e27dbe27150a647cd9c"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 99497876,
-      "sha256": "e2c1d6d74b6722b7d46c1fcb4457a047d20342449408b48abfeed326260d1d5a"
+      "size": 99522051,
+      "sha256": "b57d2003e057f82fac659f2bb72ff487cfec961801f47ef1cae3890ea5012f30"
     }
   }
 }
