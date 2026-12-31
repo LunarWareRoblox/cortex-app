@@ -1,24 +1,23 @@
 {
-  "version": "1.12.0",
-  "date": "2026-12-28",
+  "version": "1.13.0",
+  "date": "2026-12-31",
   "notes": [
-    "Bloc-notes, Ctrl M : vos pages à vous, avec un titre et du Markdown, dans tous vos projets. Gardez-y vos prompts pour plus tard. Les agents peuvent les lire, jamais les modifier.",
-    "« Enlever le style IA », dans le bouton + : ce qui a l'air fait par une IA dans vos pages, vos textes et votre code, corrigé à partir de ce que votre projet a de particulier.",
-    "Une bibliothèque de 892 fiches, avec photos, montre aux agents à quoi ressemble un travail fait par une IA, et quoi faire à la place.",
-    "Avant de rendre son travail, un agent le relit avec elle et corrige. Cela se coupe dans Paramètres, Agents.",
-    "Quand un agent regarde une page, Cortex y mesure ce qui ressemble à un modèle tout fait, et lui dit quand un texte est coupé ou caché.",
-    "Corrigé : dans l'Aperçu, un programme qui s'arrêtait tout de suite restait parfois affiché « Démarre »."
+    "Corrigé : les versions récentes de Roblox Studio bloquaient le plugin de Cortex, qui affichait « Cortex est fermé ». Après la mise à jour, fermez toutes les fenêtres de Studio, puis rouvrez votre lieu depuis Cortex.",
+    "L'IA joue à votre jeu Roblox : elle voit l'écran, marche, saute, frappe, clique avec sa propre souris, appelle les fonctions du jeu et vérifie un système du début à la fin.",
+    "Chaque jeu Roblox créé avec Cortex a sa console, à ouvrir avec le rond au logo ou F4. Vous seul la voyez, dans Studio et dans le jeu publié.",
+    "Demandez vos commandes à Cortex, par exemple « ajoute /event qui lance une tempête ». /aide, /statut, /reconnect et /effacer y sont déjà.",
+    "Quand Studio est ouvert mais pas relié, Cortex dit pourquoi et quoi faire. « Réparer le lien avec Studio » est dans le menu de l'onglet Roblox."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 49506291,
-      "sha256": "d2d2318f5361ca3c90d81eb33dcfc1f5aa314e7f1f867dc49cec101b4a8b9bbe"
+      "size": 49504853,
+      "sha256": "c8aa2948b68736cac648fcfd2fd0103fdf9affa7f840c17dc58050b8e2686a83"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 99393518,
-      "sha256": "9655e9466e4e03a8f5041a2621d5dfb47c31f84f35ac5109761ac3ecffa67399"
+      "size": 99497876,
+      "sha256": "e2c1d6d74b6722b7d46c1fcb4457a047d20342449408b48abfeed326260d1d5a"
     }
   }
 }

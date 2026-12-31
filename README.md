@@ -83,6 +83,13 @@ Avec l'extension, les agents écrivent les scripts et fabriquent modèles 3D, an
 3. Faites une fois l'« Essai dans Studio », au même endroit. L'extension est récente : signalez ce qui ne marche pas dans [Issues](https://github.com/LunarWareRoblox/cortex-app/issues).
 4. « Nouveau projet », type « Jeu Roblox ».
 
+**L'IA joue à votre jeu.** Demandez « teste la boutique » : l'agent lance la partie dans Studio, voit l'écran, marche, saute, clique avec sa propre souris, appelle les fonctions du jeu et vérifie le résultat. Laissez la fenêtre de Studio devant pendant ce temps.
+
+**Chaque jeu a sa console**, que vous seul voyez, dans Studio et dans le jeu publié. Elle s'ouvre avec le rond au logo de Cortex ou F4. `/statut` et `/reconnect` y sont déjà ; demandez les autres commandes à Cortex, par exemple « ajoute /event qui lance une tempête ».
+
+![La console d'un jeu, ouverte](images/console.webp)
+
+- **Après une mise à jour de Cortex, fermez Studio puis rouvrez-le** : un Studio déjà ouvert garde l'ancien plugin.
 - **Enregistrez le lieu vous-même**, avec Ctrl S dans Studio.
 - Les modèles et les images se publient sous votre compte Roblox. Ne publiez que ce qui est à vous.
 - Un lieu créé hors de Cortex se reprend seulement avec l'accord du propriétaire de Cortex : « Reprendre un lieu existant… » donne le code à lui envoyer.
