@@ -14,6 +14,16 @@ L'agent principal ne travaille pas lui-même : il reste disponible et vous répo
 
 Vous pouvez aussi écrire à un sous-agent qui travaille : le message attend qu'il ait fini, ou part tout de suite avec « Envoyer maintenant ».
 
+Chaque chose que vous demandez devient une **tâche**, avec son pourcentage puis « Fini ». Ouvrez-la pour voir ses étapes et qui y travaille.
+
+## Montrer ce qui ne va pas
+
+Cliquez sur un résultat, prenez **Zone** et tracez un rectangle, comme sur le bureau. Une petite note s'ouvre au-dessus : écrivez ce qu'il faut changer, puis Entrée. L'agent reçoit l'image marquée et la place exacte, corrige, et le nouveau résultat se recharge tout seul. **Avant** montre le précédent.
+
+![Un rectangle tracé sur un modèle 3D, et la note au-dessus](images/zone.webp)
+
+Cela marche sur les images et les vidéos. Avec l'extension Roblox, aussi sur les modèles 3D, les animations et les interfaces de jeu : Cortex dit à l'agent quelles pièces ou quels éléments sont à cet endroit.
+
 ## Voir et analyser
 
 **Aperçu** : votre site s'affiche dans Cortex, en taille ordinateur, tablette ou téléphone. Les agents regardent aussi la page, la prennent en photo et corrigent ce qui ne va pas avant de dire que c'est fini.

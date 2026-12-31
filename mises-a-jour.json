@@ -1,23 +1,23 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "date": "2026-12-31",
   "notes": [
-    "Quand un agent joue, teste ou prend des photos dans Roblox Studio, un bandeau en haut de l'écran le dit : « Cortex is using Roblox Studio ». Votre souris et votre clavier n'y font plus rien, pour ne pas gêner l'agent.",
-    "« Stop », sur le bandeau, vous rend Studio tout de suite. L'agent n'y touche plus jusqu'à votre prochain message.",
-    "Inspecter un modèle : sélectionnez-le dans Studio, puis « Inspecter la sélection » dans le menu de l'onglet Roblox. Cortex cherche les textures cassées, étirées, floues ou mal raccordées, les faces à l'envers, les trous et ce qui scintille, et montre le modèle de tous les côtés.",
-    "Les agents savent aussi le faire : demandez « inspecte ce modèle, a-t-il des défauts ? ».",
-    "Après la mise à jour, fermez toutes les fenêtres de Studio, puis rouvrez votre lieu depuis Cortex."
+    "Tâches : chaque chose que vous demandez a sa ligne dans le Suivi, avec son pourcentage, puis « Fini ». Ouvrez-la pour voir ses étapes et qui y travaille.",
+    "Montrer ce qui ne va pas : cliquez sur un résultat, prenez « Zone », tracez un rectangle comme sur le bureau, écrivez dans la petite note au-dessus, Entrée. Cela marche sur les images, les vidéos, les modèles 3D, les animations et les interfaces de jeu.",
+    "Cortex dit à l'agent quelles pièces du modèle ou quels éléments de l'interface sont à cet endroit, et quelle vue vous regardiez.",
+    "Aussi : une flèche pour déplacer, un clic pour prendre une pièce entière, un dessin à main levée, et jusqu'à neuf endroits envoyés ensemble.",
+    "Le résultat corrigé se recharge tout seul. « Avant » le compare au précédent."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 49528174,
-      "sha256": "6b71003c25b4feb2f8a905cf808c073d3cf06dbe8a7eb271f9a37823e6684e1f"
+      "size": 49577354,
+      "sha256": "5cfd506da1eed5b1b1c5c471e09b2d26275a06fdb6bbb769af4ff1dd40f9b9a5"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 99700800,
-      "sha256": "8bfffefd65c57f8c3d65a63fa644f765331360a705f3d61f64f208fe4070ce67"
+      "size": 99736233,
+      "sha256": "0bf6ad417b8637423223a4cf7f7053300f8ba663d5f0fb459a7306bd42cde01c"
     }
   }
 }
