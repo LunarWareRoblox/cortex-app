@@ -1,26 +1,25 @@
 {
-  "version": "1.16.0",
-  "date": "2026-12-31",
+  "version": "1.17.0",
+  "date": "2027-01-01",
   "notes": [
-    "Cortex ne se fige plus quand les agents écrivent beaucoup : vous pouvez écrire et cliquer pendant qu'ils travaillent.",
-    "Compilation automatique : dès qu'un agent change du code, Cortex le compile à sa place et lui montre l'erreur, avec le fichier et la ligne. Il la corrige avant de rendre son travail.",
-    "Elle marche pour les sites et les jeux Roblox sans rien installer, et pour Python, C#, Rust, Go, PHP et Ruby si leurs outils sont sur votre PC. Elle se coupe dans Paramètres, Agents.",
-    "Compilateur Roblox refait : il ne recompile que ce qui a changé, donne toutes les erreurs d'un coup, et un fichier en erreur ne bloque plus les autres.",
-    "Il prévient aussi de ce qui compile mais planterait en jeu : deux modules qui s'attendent, une boucle sans fin, du code de joueur lancé sur le serveur.",
-    "Le lieu Roblox s'enregistre tout seul quand les agents ont fini. Studio passe devant une seconde ou deux, jamais pendant que vous y travaillez. L'ancienne version est gardée.",
-    "Les agents ne vous demandent plus d'ouvrir un menu de Studio : ils enregistrent eux-mêmes, et reprennent une copie de récupération après un plantage.",
-    "Un bouton « Enregistrer le lieu » est dans l'onglet Roblox. L'enregistrement automatique se coupe dans Paramètres, Extensions."
+    "Les agents de l'équipe peuvent envoyer à leur tour des sous-agents invisibles : l'un cherche dans le projet ou relit le travail, pendant que l'agent continue.",
+    "Vous le voyez à une ligne dans la discussion de cet agent : « Relit le calcul des frais de port ». Un clic montre la réponse.",
+    "Un agent qui a fini attend la réponse avant de rendre son travail, et corrige ce que la relecture a trouvé.",
+    "Deux à la fois par agent, et un sous-agent invisible n'en envoie jamais d'autres. Ils ne changent aucun fichier.",
+    "Ils consomment des jetons : vous pouvez les couper dans Paramètres, Agents.",
+    "Sous la discussion d'un agent, la ligne dit maintenant ce qui se passe vraiment (« Attend une réponse », « Compile son travail ») au lieu de rester sur « Rédige ».",
+    "Nouveau projet : les étapes n'affichent plus deux numéros après un passage par les Paramètres."
   ],
   "files": {
     "cortex": {
       "name": "Cortex-Installer.exe",
-      "size": 53495936,
-      "sha256": "80fc6dec18089b04c6ac4f2dca5a437421f3179bb2f175d03a1af0251325c976"
+      "size": 53472553,
+      "sha256": "1b2b4ce8de232fd22c2232263504d514636c65cef0b6282c9764482bd0a5b694"
     },
     "roblox": {
       "name": "Cortex-Installer-roblox.exe",
-      "size": 103714918,
-      "sha256": "dc2a06f875f79618b650d2284a58df1a635f500573496db9970bb3fa73803d2a"
+      "size": 103737534,
+      "sha256": "431084710289ba78cc988a2c33ab0858c929e8acf48def101593be8463400fba"
     }
   }
 }

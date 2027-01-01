@@ -10,7 +10,7 @@ Prenez l'un ou l'autre : ils s'installent au même endroit.
 
 ![Une discussion avec l'agent principal, et le suivi des sous-agents](images/discussions.webp)
 
-L'agent principal ne travaille pas lui-même : il reste disponible et vous répond pendant que l'équipe avance. Pour une simple recherche, il envoie un sous-agent invisible et vous donne la réponse.
+L'agent principal ne travaille pas lui-même : il reste disponible et vous répond pendant que l'équipe avance. Pour une simple recherche, il envoie un sous-agent invisible et vous donne la réponse. Les agents de l'équipe peuvent en envoyer aussi, pour chercher dans le projet ou faire relire leur travail.
 
 Vous pouvez aussi écrire à un sous-agent qui travaille : le message attend qu'il ait fini, ou part tout de suite avec « Envoyer maintenant ».
 
